@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 288" width="880" height="288" role="img" aria-labelledby="title desc">
   <title id="title">Praveen Miryala</title>
-  <desc id="desc">Python, Go, and applied AI. A Signal-style panel connects backend APIs, AI workflows, and macOS utilities.</desc>
+  <desc id="desc">Python, Go, and applied AI. A Signal-style panel connects backend APIs, AI workflows, and personal macOS projects.</desc>
   <style>
     text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
     .name { fill: #e8f4f9; font-size: 45px; font-weight: 700; letter-spacing: -3px; }
@@ -122,8 +122,8 @@
     <circle class="spark third" cx="504" cy="204" r="4" fill="#b6a4ff" filter="url(#halo)"/>
     <rect x="519" y="198" width="14" height="12" rx="2" stroke="#b6a4ff" stroke-width="1.5" fill="none"/>
     <path d="m522 201 2 2-2 2m4 0h4" stroke="#b6a4ff" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="label" x="545" y="209">macOS utilities</text>
-    <text class="small" x="800" y="209" text-anchor="end">Swift / Zig</text>
+    <text class="label" x="545" y="209">Personal projects</text>
+    <text class="small" x="800" y="209" text-anchor="end">macOS tools</text>
   </g>
 
   <path class="muted-line" d="M51 250h778"/>

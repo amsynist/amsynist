@@ -1,13 +1,21 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-signal-still.svg">
-  <img src="assets/profile-signal.svg" alt="Praveen Miryala · Backend engineering and applied AI" width="880">
+  <img src="assets/profile-signal-motion.svg" alt="Praveen Miryala · Backend systems and applied AI" width="880">
 </picture>
 
-I build Python and Go services for AI products, including retrieval, agent workflows, and the data pipelines behind them. I also build native macOS tools for working with coding agents.
+I build Python and Go backends for AI products. My work spans agent workflows, retrieval, asynchronous data pipelines, and AWS infrastructure.
 
 [Portfolio](https://www.pravincodes.in/) · [Repositories](https://github.com/amsynist?tab=repositories)
 
-## Featured projects
+## Professional work
+
+- Led a team building agents that convert mobile task requests into executable notebooks for app evaluation.
+- Built asynchronous ingestion and semantic search pipelines, then combined image and text embeddings for recommendations.
+- Led backend work on a medical imaging platform and managed its AWS infrastructure, including DICOM processing.
+
+## Personal projects
+
+Outside work, I build AI-integrated macOS apps and utilities for fun and to customize my daily workflow.
 
 <table>
   <tr>
@@ -83,11 +91,5 @@ I build Python and Go services for AI products, including retrieval, agent workf
   <img src="assets/stack/nix.svg" alt="Nix" width="59" height="30">
   <img src="assets/stack/ffmpeg.svg" alt="FFmpeg" width="83" height="30">
 </p>
-
-## Engineering highlights
-
-- Led a team building agents that convert mobile task requests into executable notebooks for app evaluation.
-- Built asynchronous ingestion and semantic search pipelines, then combined image and text embeddings for recommendations.
-- Led backend work on a medical imaging platform and managed its AWS infrastructure, including DICOM processing.
 
 <sub>Technology marks from <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a> and custom symbols.</sub>
