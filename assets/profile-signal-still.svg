@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="215" viewBox="0 0 880 215" role="img" aria-labelledby="title description">
+  <title id="title">Praveen Miryala</title>
+  <desc id="description">Backend systems and applied AI. An illustration shows APIs, data, and models connecting to one output.</desc>
+  <style>
+    svg {
+      --paper: #101b19;
+      --line: #324440;
+      --dots: #2d423d;
+      --ink: #f2f4ea;
+      --muted: #a0b5ad;
+      --signal: #84e7c1;
+      --warm: #f0bd78;
+      --socket: #1b3029;
+    }
+    @media (prefers-color-scheme: light) {
+      svg {
+        --paper: #f4f7ee;
+        --line: #c0cec1;
+        --dots: #d5dfd2;
+        --ink: #172923;
+        --muted: #445d50;
+        --signal: #16664b;
+        --warm: #8b4c1d;
+        --socket: #e0eade;
+      }
+    }
+    .surface { fill: var(--paper); stroke: var(--line); }
+    .dot { fill: var(--dots); }
+    .route { fill: none; stroke: var(--line); stroke-width: 1.5; }
+    .route-ready { fill: none; stroke: var(--signal); opacity: .52; stroke-width: 1.5; }
+    .socket { fill: var(--socket); stroke: var(--line); }
+    .junction { fill: var(--paper); stroke: var(--signal); stroke-width: 1.5; }
+    .terminal { fill: var(--socket); stroke: var(--signal); stroke-width: 1.5; }
+    .glyph { fill: none; stroke: var(--signal); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .output { fill: var(--warm); }
+    .name { fill: var(--ink); font: 650 53px system-ui, sans-serif; letter-spacing: -2.9px; }
+    .role { fill: var(--muted); font: 21px system-ui, sans-serif; }
+    .label { fill: var(--muted); font: 12px ui-monospace, monospace; letter-spacing: 1.1px; }
+    .mark { fill: var(--signal); font: 12px ui-monospace, monospace; letter-spacing: 1.5px; }
+  </style>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="2" cy="2" r=".85"/>
+    </pattern>
+    <path id="upper-path" pathLength="1" d="M590 57h45c36 0 35 49 74 49"/>
+    <path id="middle-path" pathLength="1" d="M590 106h119"/>
+    <path id="lower-path" pathLength="1" d="M590 155h45c36 0 35-49 74-49"/>
+    <path id="output-path" pathLength="1" d="M713 106h66"/>
+  </defs>
+
+  <rect class="surface" x=".5" y=".5" width="879" height="214" rx="19"/>
+  <rect x="489" y="22" width="351" height="171" rx="15" fill="url(#grid)"/>
+
+  <path class="glyph" d="M44 49l5 5-5 5m9 0h6"/>
+  <text class="mark" x="68" y="58">@amsynist</text>
+  <text class="name" x="40" y="118">Praveen Miryala</text>
+  <text class="role" x="43" y="153">Backend systems &amp; applied AI</text>
+
+  <use href="#upper-path" class="route"/>
+  <use href="#middle-path" class="route"/>
+  <use href="#lower-path" class="route"/>
+  <use href="#output-path" class="route-ready"/>
+
+  <g transform="translate(506 43)">
+    <rect class="socket" width="85" height="28" rx="7"/>
+    <path class="glyph" d="M13 10l-4 4 4 4m5-8 4 4-4 4"/>
+    <text class="label" x="30" y="18">APIs</text>
+  </g>
+  <g transform="translate(506 92)">
+    <rect class="socket" width="85" height="28" rx="7"/>
+    <ellipse class="glyph" cx="15.5" cy="10.5" rx="5.5" ry="2.5"/>
+    <path class="glyph" d="M10 11v6c0 3 11 3 11 0v-6m-11 3c0 3 11 3 11 0"/>
+    <text class="label" x="30" y="18">DATA</text>
+  </g>
+  <g transform="translate(506 141)">
+    <rect class="socket" width="85" height="28" rx="7"/>
+    <path class="glyph" d="M15.5 7v14M9 14h13m-11-4.5 9 9m0-9-9 9"/>
+    <text class="label" x="30" y="18">MODELS</text>
+  </g>
+
+  <circle class="junction" cx="711" cy="106" r="5"/>
+  <circle class="terminal" cx="795" cy="106" r="16"/>
+  <circle class="output" cx="795" cy="106" r="4"/>
+</svg>
