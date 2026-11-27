@@ -1,121 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="215" viewBox="0 0 880 215" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 288" width="880" height="288" role="img" aria-labelledby="title desc">
   <title id="title">Praveen Miryala</title>
-  <desc id="description">Backend systems and applied AI. An illustration shows APIs, data, and models connecting to one output.</desc>
+  <desc id="desc">Python, Go, and applied AI. A Signal-style panel connects backend APIs, AI workflows, and macOS utilities.</desc>
   <style>
-    svg {
-      --paper: #101b19;
-      --line: #324440;
-      --dots: #2d423d;
-      --ink: #f2f4ea;
-      --muted: #a0b5ad;
-      --signal: #84e7c1;
-      --warm: #f0bd78;
-      --socket: #1b3029;
-    }
-    @media (prefers-color-scheme: light) {
-      svg {
-        --paper: #f4f7ee;
-        --line: #c0cec1;
-        --dots: #d5dfd2;
-        --ink: #172923;
-        --muted: #445d50;
-        --signal: #16664b;
-        --warm: #8b4c1d;
-        --socket: #e0eade;
-      }
-    }
-    .surface { fill: var(--paper); stroke: var(--line); }
-    .dot { fill: var(--dots); }
-    .route { fill: none; stroke: var(--line); stroke-width: 1.5; }
-    .route-ready { fill: none; stroke: var(--signal); opacity: .52; stroke-width: 1.5; }
-    .socket { fill: var(--socket); stroke: var(--line); }
-    .junction { fill: var(--paper); stroke: var(--signal); stroke-width: 1.5; }
-    .terminal { fill: var(--socket); stroke: var(--signal); stroke-width: 1.5; }
-    .glyph { fill: none; stroke: var(--signal); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-    .output { fill: var(--warm); }
-    .name { fill: var(--ink); font: 650 53px system-ui, sans-serif; letter-spacing: -2.9px; }
-    .role { fill: var(--muted); font: 21px system-ui, sans-serif; }
-    .label { fill: var(--muted); font: 12px ui-monospace, monospace; letter-spacing: 1.1px; }
-    .mark { fill: var(--signal); font: 12px ui-monospace, monospace; letter-spacing: 1.5px; }
-    .pulse {
-      fill: none;
-      stroke: var(--signal);
-      stroke-width: 2.5;
-      stroke-linecap: round;
-      stroke-dasharray: .22 1.1;
-      stroke-dashoffset: .23;
-      opacity: 0;
-      animation: pass 1.35s cubic-bezier(.45, 0, .5, 1) 1 both;
-    }
-    .pulse-two { animation-delay: .29s; }
-    .pulse-three { animation-delay: .5s; }
-    .pulse-out { animation-delay: 1.27s; animation-duration: .8s; }
-    .finish {
-      fill: none;
-      stroke: var(--warm);
-      stroke-width: 1.5;
-      transform-origin: 795px 106px;
-      animation: settle .72s ease-out 1.95s 1 both;
-    }
-    @keyframes pass {
-      0% { opacity: 0; stroke-dashoffset: .23; }
-      14%, 83% { opacity: 1; }
-      100% { opacity: 0; stroke-dashoffset: -1; }
-    }
-    @keyframes settle {
-      from { opacity: .85; transform: scale(.5); }
-      to { opacity: 0; transform: scale(1.38); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .pulse, .finish { animation: none; opacity: 0; }
-    }
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .name { fill: #e8f4f9; font-size: 45px; font-weight: 700; letter-spacing: -3px; }
+    .role { fill: #7be1c2; font-size: 21px; letter-spacing: -.7px; }
+    .label { fill: #cddde6; font-size: 15px; font-weight: 600; }
+    .small { fill: #9aafbd; font-size: 13px; }
+    .handle { fill: #b5d0da; font-size: 14px; letter-spacing: .6px; }
+    .muted-line { fill: none; stroke: #263d48; stroke-width: 1.25; }
+    .rim { fill: none; stroke: #4b9e92; stroke-width: 1.5; }
+    .port { fill: #111e27; stroke: #375565; stroke-width: 1.2; }
+    .trace-ready { fill: none; stroke: #406b6f; stroke-width: 1.3; }
+    .runner, .rim-runner { fill: none; stroke: #91f4d6; stroke-width: 2; stroke-linecap: round; stroke-dasharray: .12 1.2; stroke-dashoffset: .13; opacity: 0; }
+    .spark { opacity: 0; }
+    /* One sequence, with the static layout fully readable throughout. */
+    .rim-runner { animation: trace 2.05s cubic-bezier(.42,.04,.34,1) .12s both; }
+    .runner { animation: trace 1.35s cubic-bezier(.42,.04,.34,1) .28s both; }
+    .runner.second { animation-delay: .62s; }
+    .runner.third { animation-delay: .96s; }
+    .row-one { animation: reveal .62s cubic-bezier(.18,.82,.25,1) .76s both; }
+    .row-two { animation: reveal .62s cubic-bezier(.18,.82,.25,1) 1.10s both; }
+    .row-three { animation: reveal .62s cubic-bezier(.18,.82,.25,1) 1.44s both; }
+    .spark { animation: glow .95s ease-out 1.55s both; }
+    .spark.second { animation-delay: 1.89s; }
+    .spark.third { animation-delay: 2.23s; }
+    .companion { transform-origin: 440px 46px; animation: wake .85s cubic-bezier(.22,.7,.25,1) .12s both; }
+    @keyframes trace { 0% { opacity: 0; stroke-dashoffset: .13; } 12%, 83% { opacity: 1; } 100% { opacity: 0; stroke-dashoffset: -1; } }
+    @keyframes reveal { from { opacity: .65; transform: translateX(-10px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes glow { 0% { opacity: 0; } 18% { opacity: .9; } 100% { opacity: 0; } }
+    @keyframes wake { from { transform: translateY(6px) scale(.9); } 55% { transform: translateY(-2px) scale(1.03); } to { transform: translateY(0) scale(1); } }
+    @media (prefers-reduced-motion: reduce) { .runner, .rim-runner, .spark, .row-one, .row-two, .row-three, .companion { animation: none; } }
   </style>
   <defs>
-    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle class="dot" cx="2" cy="2" r=".85"/>
+    <linearGradient id="shell" x2=".75" y2="1">
+      <stop stop-color="#152b36"/><stop offset=".35" stop-color="#0b151d"/><stop offset="1" stop-color="#05080b"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".53" cy="0" r=".78">
+      <stop stop-color="#1b4044"/><stop offset=".46" stop-color="#101e27"/><stop offset="1" stop-color="#0a1118"/>
+    </radialGradient>
+    <linearGradient id="card" x2="1" y2=".8">
+      <stop stop-color="#122630"/><stop offset="1" stop-color="#0d171f"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".6" y2="1">
+      <stop stop-color="#233c43"/><stop offset=".52" stop-color="#0b151c"/><stop offset="1" stop-color="#12272b"/>
+    </linearGradient>
+    <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17V0H17" fill="none" stroke="#668892" stroke-opacity=".18" stroke-width=".7"/>
     </pattern>
-    <path id="upper-path" pathLength="1" d="M590 57h45c36 0 35 49 74 49"/>
-    <path id="middle-path" pathLength="1" d="M590 106h119"/>
-    <path id="lower-path" pathLength="1" d="M590 155h45c36 0 35-49 74-49"/>
-    <path id="output-path" pathLength="1" d="M713 106h66"/>
+    <filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="frame-run" pathLength="1" d="M29 75V66q0-11 11-11h800q11 0 11 11v174q0 11-11 11H40q-11 0-11-11v-19"/>
+    <path id="route-top" pathLength="1" d="M440 67v31q0 24 24 24h41"/>
+    <path id="route-mid" pathLength="1" d="M440 67v72q0 24 24 24h41"/>
+    <path id="route-bottom" pathLength="1" d="M440 67v113q0 24 24 24h41"/>
   </defs>
 
-  <rect class="surface" x=".5" y=".5" width="879" height="214" rx="19"/>
-  <rect x="489" y="22" width="351" height="171" rx="15" fill="url(#grid)"/>
+  <rect x="1" y="1" width="878" height="286" rx="22" fill="url(#shell)" stroke="#355b66" stroke-width="2"/>
+  <rect x="15" y="41" width="850" height="223" rx="15" fill="url(#glass)" stroke="#233742"/>
+  <rect x="29" y="55" width="822" height="196" rx="11" fill="url(#grid)" stroke="#27434c"/>
+  <path class="rim" d="M29 76V67q0-12 12-12h10m778 0h10q12 0 12 12v9m0 154v9q0 12-12 12h-10m-778 0H41q-12 0-12-12v-9"/>
+  <use href="#frame-run" class="rim-runner" filter="url(#halo)"/>
 
-  <path class="glyph" d="M44 49l5 5-5 5m9 0h6"/>
-  <text class="mark" x="68" y="58">@amsynist</text>
-  <text class="name" x="40" y="118">Praveen Miryala</text>
-  <text class="role" x="43" y="153">Backend systems &amp; applied AI</text>
-
-  <use href="#upper-path" class="route"/>
-  <use href="#middle-path" class="route"/>
-  <use href="#lower-path" class="route"/>
-  <use href="#output-path" class="route-ready"/>
-  <use href="#upper-path" class="pulse"/>
-  <use href="#middle-path" class="pulse pulse-two"/>
-  <use href="#lower-path" class="pulse pulse-three"/>
-  <use href="#output-path" class="pulse pulse-out"/>
-
-  <g transform="translate(506 43)">
-    <rect class="socket" width="85" height="28" rx="7"/>
-    <path class="glyph" d="M13 10l-4 4 4 4m5-8 4 4-4 4"/>
-    <text class="label" x="30" y="18">APIs</text>
-  </g>
-  <g transform="translate(506 92)">
-    <rect class="socket" width="85" height="28" rx="7"/>
-    <ellipse class="glyph" cx="15.5" cy="10.5" rx="5.5" ry="2.5"/>
-    <path class="glyph" d="M10 11v6c0 3 11 3 11 0v-6m-11 3c0 3 11 3 11 0"/>
-    <text class="label" x="30" y="18">DATA</text>
-  </g>
-  <g transform="translate(506 141)">
-    <rect class="socket" width="85" height="28" rx="7"/>
-    <path class="glyph" d="M15.5 7v14M9 14h13m-11-4.5 9 9m0-9-9 9"/>
-    <text class="label" x="30" y="18">MODELS</text>
+  <path d="M338 1h204l-12 23q-6 12-20 12H370q-14 0-20-12Z" fill="#030609" stroke="#355960"/>
+  <path d="M381 18h27m64 0h27" stroke="#427373" stroke-width="1.25" stroke-linecap="round"/>
+  <g class="companion">
+    <path d="M416 55c-10 0-12-17-1-17m49 17c10 0 12-17 1-17" stroke="#5cbeaa" stroke-width="4" stroke-linecap="round"/>
+    <path d="M440 22c-17 0-26 12-26 28 0 14 7 20 26 20s26-6 26-20c0-16-9-28-26-28Z" fill="url(#face)" stroke="#7be1c2" stroke-width="1.8"/>
+    <path d="M422 39q3-9 12-12" fill="none" stroke="#8db4b7" stroke-linecap="round" opacity=".55"/>
+    <path d="M432 44v6m16-6v6m-13 6q5 6 10 0" fill="none" stroke="#8bf0ce" stroke-width="2.7" stroke-linecap="round" filter="url(#halo)"/>
   </g>
 
-  <circle class="junction" cx="711" cy="106" r="5"/>
-  <circle class="finish" cx="795" cy="106" r="21"/>
-  <circle class="terminal" cx="795" cy="106" r="16"/>
-  <circle class="output" cx="795" cy="106" r="4"/>
+  <path d="M51 89l5 5-5 5m10 0h7" fill="none" stroke="#7be1c2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="handle" x="78" y="99">@amsynist</text>
+  <text class="name" x="48" y="158">Praveen Miryala</text>
+  <text class="role" x="51" y="195">Backend systems &amp; applied AI</text>
+
+  <use href="#route-top" class="trace-ready"/><use href="#route-mid" class="trace-ready"/><use href="#route-bottom" class="trace-ready"/>
+  <use href="#route-top" class="runner" filter="url(#halo)"/><use href="#route-mid" class="runner second" filter="url(#halo)"/><use href="#route-bottom" class="runner third" filter="url(#halo)"/>
+
+  <g class="row-one">
+    <rect x="504" y="106" width="312" height="32" rx="7" fill="url(#card)" stroke="#365866"/>
+    <circle class="port" cx="504" cy="122" r="4"/>
+    <circle class="spark" cx="504" cy="122" r="4" fill="#7be1c2" filter="url(#halo)"/>
+    <path d="M523 118l-4 4 4 4m6-8 4 4-4 4" stroke="#7be1c2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="label" x="545" y="127">Backend APIs</text>
+    <text class="small" x="800" y="127" text-anchor="end">Python / Go</text>
+  </g>
+  <g class="row-two">
+    <rect x="504" y="147" width="312" height="32" rx="7" fill="url(#card)" stroke="#365866"/>
+    <circle class="port" cx="504" cy="163" r="4"/>
+    <circle class="spark second" cx="504" cy="163" r="4" fill="#5ab8ff" filter="url(#halo)"/>
+    <path d="M526 156v14m-7-7h14m-12-5 10 10m0-10-10 10" stroke="#5ab8ff" stroke-width="1.4" stroke-linecap="round"/>
+    <text class="label" x="545" y="168">AI workflows</text>
+    <text class="small" x="800" y="168" text-anchor="end">Agents / RAG</text>
+  </g>
+  <g class="row-three">
+    <rect x="504" y="188" width="312" height="32" rx="7" fill="url(#card)" stroke="#365866"/>
+    <circle class="port" cx="504" cy="204" r="4"/>
+    <circle class="spark third" cx="504" cy="204" r="4" fill="#b6a4ff" filter="url(#halo)"/>
+    <rect x="519" y="198" width="14" height="12" rx="2" stroke="#b6a4ff" stroke-width="1.5" fill="none"/>
+    <path d="m522 201 2 2-2 2m4 0h4" stroke="#b6a4ff" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="label" x="545" y="209">macOS utilities</text>
+    <text class="small" x="800" y="209" text-anchor="end">Swift / Zig</text>
+  </g>
+
+  <path class="muted-line" d="M51 250h778"/>
+  <path d="M51 269h14l4-4 4 8 5-11 5 7h15" fill="none" stroke="#7be1c2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M772 269h57" stroke="#375561" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="833" cy="269" r="2" fill="#7be1c2"/>
 </svg>

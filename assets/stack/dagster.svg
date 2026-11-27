@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="30" viewBox="0 0 91 30" role="img">
+  <title>Dagster</title>
+  <rect x=".5" y=".5" width="90" height="29" rx="6" fill="#0c151d" stroke="#345161"/>
+  <g transform="translate(8 7) scale(.667)"><g fill="none" stroke="#b6a4ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M5 9v3h14V9m-7 3v3"/></g></g>
+  <text x="30" y="19" fill="#e3edf3" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">Dagster</text>
+</svg>
